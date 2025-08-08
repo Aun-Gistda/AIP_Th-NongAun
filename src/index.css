@@ -1,0 +1,14 @@
+@import url('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css');
+
+.leaflet-default-icon-path {
+  background-image: url('https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png');
+}
+
+
+* {
+  padding: 0;
+  margin: 0;
+
+  font-family: 'Noto Sans Thai', 'Noto Sans', sans-serif !important;
+  scroll-behavior: smooth;
+}

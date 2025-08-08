@@ -1,0 +1,67 @@
+.blinking-dot {
+  width: 10px;
+  height: 10px;
+  background: #3bc460;
+  border-radius: 50%;
+  box-shadow: 0 0 8px 4px rgba(211, 255, 202, 0.7);
+  animation: blink 1s infinite;
+  cursor: pointer;
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 8px 4px rgba(211, 255, 202, 0.7);
+  }
+  50% {
+    opacity: 0.2;
+    box-shadow: 0 0 4px 2px rgba(211, 255, 202, 0.3);
+  }
+}
+
+.hide-during-export {
+  display: none !important;
+}
+
+.center-symbol {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.center-symbol div {
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.center-symbol:hover div {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4) !important;
+}
+
+.hide-during-export {
+  visibility: hidden !important;
+}
+
+.esri-ui-manual-container>.esri-component {
+  border-radius: 8px;
+}
+
+.custom-widget-container {
+  top: 448px;
+  left: 173px;
+  z-index: 10000;
+  border-radius: 8px;
+}
+
+.Map3D_Control {
+  pointer-events: none;
+}
+
+.esri-measurement-widget-content__measurement {
+  flex-direction: row;
+}
+

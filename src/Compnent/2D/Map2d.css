@@ -1,0 +1,4 @@
+.leaflet-touch .leaflet-control-attribution, .leaflet-touch .leaflet-control-layers, .leaflet-touch .leaflet-bar {
+    z-index: 999;
+    position: absolute;
+}

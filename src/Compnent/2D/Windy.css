@@ -1,0 +1,18 @@
+#mobile-ovr-select,
+#embed-zoom,
+#progress-bar,
+#logo-wrapper,
+#bottom {
+  display: none !important;
+}
+
+#windy #map-container .leaflet-tile-pane .basemap-layer {
+    display: none;
+}
+
+#windy [data-label] {
+  display: none !important;
+}
+
+
+
